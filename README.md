@@ -56,6 +56,11 @@ non-interactive IDE run configs. Common shell setup puts `~/.local/bin` on the
 path for managed user commands. Generated Fisher plugin output is intentionally
 not checked in.
 
+Common fish setup supplies the 1Password SSH agent to Herdr on macOS when the
+inherited agent is unset or is the default launchd agent. The override is local
+to the command and preserves custom or SSH-forwarded agents. It does not restart
+an existing Herdr server or replace that server's selected upstream agent.
+
 Editor behavior is managed at two levels: portable text rules live in
 `.editorconfig`, while macOS-only application defaults are written with small
 idempotent scripts. Source-controlled Terminal and iTerm2 themes are imported
