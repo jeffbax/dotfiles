@@ -1,4 +1,5 @@
 tap "heroku/brew"
 
+brew "appsignal/appsignal-cli/appsignal-cli"
 brew "csvkit"
 brew "heroku/brew/heroku"
