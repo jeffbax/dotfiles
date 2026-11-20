@@ -3,7 +3,7 @@ if [ "${NODE_USE_SYSTEM_CA:-}" != 1 ]; then
   export NODE_USE_SYSTEM_CA=1
 fi
 
-postgres_bin="/opt/homebrew/opt/postgresql@17/bin"
+postgres_bin="/opt/homebrew/opt/postgresql@18/bin"
 if [ -x "$postgres_bin/pg_dump" ]; then
   case ":$PATH:" in
   *":$postgres_bin:"*) ;;

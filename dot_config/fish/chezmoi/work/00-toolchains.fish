@@ -7,6 +7,6 @@ else if test "$NODE_USE_SYSTEM_CA" != 1
     set -Ux NODE_USE_SYSTEM_CA 1
 end
 
-if test -x /opt/homebrew/opt/postgresql@17/bin/psql
-    fish_add_path --global --move --prepend /opt/homebrew/opt/postgresql@17/bin
+if test -x /opt/homebrew/opt/postgresql@18/bin/psql
+    fish_add_path --global --move --prepend /opt/homebrew/opt/postgresql@18/bin
 end
