@@ -8,6 +8,7 @@ cask "cyberduck"
 # cask "diffusionbee" # https://diffusionbee.com local AI image gen
 cask "discord"
 # cask "docker-desktop"
+cask "firefox@developer-edition"
 cask "handbrake-app"
 # cask "hermes-desktop"
 cask "little-snitch"
